@@ -19,7 +19,7 @@ Four conversational skills that guide you from brand setup to published-ready vi
 
 ```bash
 git clone https://github.com/swaroop2004/Proven-Viral-Content-System.git
-cd Proven-Viral-Content-Automation
+cd Proven-Viral-Content-System
 cp .env.example .env
 python scripts/magichour_video.py check-key
 ```

@@ -16,7 +16,7 @@ No pip dependencies — helpers use Python standard library only.
 
 ```bash
 git clone <your-repo-url>
-cd Proven-Viral-Content-Automation
+cd Proven-Viral-Content-System
 cp .env.example .env   # Windows: copy .env.example .env
 ```
 
@@ -129,7 +129,7 @@ Add this repo's skills directory to `~/.hermes/config.yaml`:
 ```yaml
 skills:
   external_dirs:
-    - /absolute/path/to/Proven-Viral-Content-Automation/.agents/skills
+    - /absolute/path/to/Proven-Viral-Content-System/.agents/skills
 ```
 
 Persistent instructions: Hermes reads `AGENTS.md` from the repo.
